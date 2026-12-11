@@ -5,17 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FAQ | Joy Luck Club</title>
 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-
-
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
   <link rel="stylesheet" href="style.css">
-
- 
 </head>
 <body>
-<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-   <!-- Minimalist Red & Yellow Navbar -->
-    <nav class="custom-navbar">
+
+  <!-- Minimalist Red & Yellow Navbar -->
+  <nav class="custom-navbar">
     <div class="container">
       <a class="navbar-brand" href="index.html">Joy Luck Club</a>
       <ul class="navbar-nav">
@@ -32,8 +28,6 @@
     </div>
   </nav>
 
-
-
   <!-- Page Header -->
   <header class="custom-header text-center">
     <div class="container">
@@ -42,53 +36,42 @@
     </div>
   </header>
 
-  <!-- FAQ Accordion Section -->
+  <!-- FAQ Accordion Section (Updated for Bootstrap v6) -->
+    <!-- FAQ Accordion Section -->
+    <!-- FAQ Accordion Section -->
   <main class="container my-5">
     <div class="accordion custom-accordion" id="faqAccordion">
       
-      <div class="accordion-item">
-        <h2 class="accordion-header" id="headingOne">
-          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-            Question 1 (fill later)
-          </button>
-        </h2>
-        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
-          <div class="accordion-body">
-            Answer 1 (fill later)
-          </div>
+      <details class="accordion-item" open>
+        <summary class="accordion-header">
+          <span class="faq-btn">Do you have to be Chinese to join?</span>
+        </summary>
+        <div class="accordion-body">
+          No! Joy Luck Club may be a Chinese cultural club, but anyone can can come to participate and learn!
         </div>
-      </div>
+      </details>
 
-      <div class="accordion-item">
-        <h2 class="accordion-header" id="headingTwo">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-            Question 2 (fill later)
-          </button>
-        </h2>
-        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
-          <div class="accordion-body">
-            Answer 2 (fill later)
-          </div>
+      <details class="accordion-item">
+        <summary class="accordion-header">
+          <span class="faq-btn">Do I need to know Mahjong to join?</span>
+        </summary>
+        <div class="accordion-body">
+          Definetly not! We will teach people how to play at meetings and there will be tables for beginners!
         </div>
-      </div>
+      </details>
 
-      <div class="accordion-item">
-        <h2 class="accordion-header" id="headingThree">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-            Question 3 (fill later)
-          </button>
-        </h2>
-        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
-          <div class="accordion-body">
-            Answer 3 (fill later)
-          </div>
-        </div>
-      </div>
+      <details class="accordion-item">
+        <summary class="accordion-header">
+          <span class="faq-btn">What do meetings typically look like?</span>
+        </summary>
+        <div class="accordion-body">
+        Meetings will normally consist of playing and learning Mahjong or watching a Chinese cultural movie and snacks!
+      </details>
 
     </div>
   </main>
 
 
-
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </body>
 </html>

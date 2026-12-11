@@ -114,7 +114,7 @@ body {
 
 /* Upgraded Page Header Banner */
 .custom-header {
-  padding: 80px 0;
+  padding: 40px 0;
   background: radial-gradient(circle at top, #fff8e1 0%, #ffffff 100%);
   border-bottom: 2px solid #ffe082;
 }
@@ -132,20 +132,36 @@ body {
   margin: 0 auto;
 }
 
-/* FAQ Accordion Styling */
-.custom-accordion .accordion-button:not(.collapsed) {
+/* Full-Width Red & Yellow FAQ Accordion */
+/* Keep the outer header bar white */
+.custom-accordion summary.accordion-header {
+  background-color: #ffffff !important;
+  padding: 1rem 1.25rem;
+}
+
+/* Closed question button look */
+.faq-btn {
+  display: inline-block;
+  padding: 6px 14px;
+  font-weight: 600;
+  color: var(--theme-red);
+  background-color: #f8f9fa;
+  border: 2px solid #dee2e6;
+  border-radius: 3px;
+  transition: all 0.15s ease;
+}
+
+.custom-accordion summary.accordion-header:hover .faq-btn {
+  border-color: var(--theme-red);
+  color: var(--theme-red);
+}
+
+/* Open question: Red & Yellow raised button look */
+.custom-accordion .accordion-item[open] .faq-btn {
   background-color: var(--theme-red);
   color: var(--theme-yellow);
-  font-weight: 600;
+  border-top: 2px solid #d32f2f;
+  border-left: 2px solid #d32f2f;
+  border-right: 2px solid #4a0000;
+  border-bottom: 2px solid #4a0000;
 }
-
-.custom-accordion .accordion-button:focus {
-  border-color: var(--theme-gold);
-  box-shadow: 0 0 0 0.25rem rgba(255, 179, 0, 0.3);
-}
-
-.navbar-collapse {
-  display: flex !important;
-  flex-basis: auto !important;
-}
-
