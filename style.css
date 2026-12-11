@@ -143,3 +143,9 @@ body {
   border-color: var(--theme-gold);
   box-shadow: 0 0 0 0.25rem rgba(255, 179, 0, 0.3);
 }
+
+.navbar-collapse {
+  display: flex !important;
+  flex-basis: auto !important;
+}
+
