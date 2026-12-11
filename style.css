@@ -1,0 +1,88 @@
+/* Import clean Google Font */
+@import url('https://googleapis.com');
+
+:root {
+  --theme-red: #a81c1c;
+  --theme-dark-red: #7a1010;
+  --theme-yellow: #ffd54f;
+  --theme-gold: #ffb300;
+  --theme-light-bg: #fffdf7;
+}
+
+body {
+  background-color: var(--theme-light-bg);
+  color: #2b2b2b;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Polished Red & Yellow Navbar */
+.custom-navbar {
+  background: linear-gradient(90deg, var(--theme-dark-red), var(--theme-red));
+  border-bottom: 3px solid var(--theme-gold);
+  padding: 0.85rem 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.custom-navbar .navbar-brand {
+  color: var(--theme-yellow);
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+}
+
+.custom-navbar .navbar-brand:hover {
+  color: #ffffff;
+}
+
+/* Pill-shaped Navbar Links */
+.custom-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  margin-left: 0.5rem;
+  padding: 0.45rem 1.1rem !important;
+  border-radius: 50px;
+  transition: all 0.2s ease-in-out;
+}
+
+.custom-navbar .nav-link:hover {
+  background-color: rgba(255, 213, 79, 0.18);
+  color: var(--theme-yellow);
+}
+
+.custom-navbar .nav-link.active {
+  background-color: var(--theme-yellow);
+  color: var(--theme-dark-red) !important;
+  font-weight: 600;
+}
+
+/* Upgraded Page Header Banner */
+.custom-header {
+  padding: 80px 0;
+  background: radial-gradient(circle at top, #fff8e1 0%, #ffffff 100%);
+  border-bottom: 2px solid #ffe082;
+}
+
+.custom-header h1 {
+  color: var(--theme-red);
+  font-weight: 700;
+  font-size: 2.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.custom-header .lead {
+  color: #5c5c5c;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* FAQ Accordion Styling */
+.custom-accordion .accordion-button:not(.collapsed) {
+  background-color: var(--theme-red);
+  color: var(--theme-yellow);
+  font-weight: 600;
+}
+
+.custom-accordion .accordion-button:focus {
+  border-color: var(--theme-gold);
+  box-shadow: 0 0 0 0.25rem rgba(255, 179, 0, 0.3);
+}
